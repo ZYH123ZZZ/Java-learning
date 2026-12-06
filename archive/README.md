@@ -21,13 +21,15 @@
 
 ```
 archive\
-├── week_1\   第一周  Day1  ~ Day7      8 个目录   26 个文件
-├── week_2\   第二周  Day8  ~ Day14     9 个目录   49 个文件
-├── week_3\   第三周  Day15 ~ Day21     8 个目录   45 个文件
-├── week_4\   第四周  Day22 ~ Day28     7 个目录   44 个文件
-├── week_5\   第五周  Day29 ~ Day34    7 个目录   34 个文件
-└── week_6\   第六周  Day36 ~ Day39    5 个目录   14 个文件
+├── week_1\   第一周  Day1  ~ Day7      8 个目录   34 个文件
+├── week_2\   第二周  Day8  ~ Day14     9 个目录   54 个文件
+├── week_3\   第三周  Day15 ~ Day21     8 个目录   57 个文件
+├── week_4\   第四周  Day22 ~ Day28     7 个目录   80 个文件
+├── week_5\   第五周  Day29 ~ Day34    7 个目录   49 个文件
+└── week_6\   第六周  Day36 ~ Day39   10 个目录  135 个文件
 ```
+
+**计数口径（2026-12-06 重算）：**「目录数」= `week_N` 下的顶层目录个数；「文件数」= 该目录**含 `check\` 子目录在内**的全部文件。
 
 **分周规则：按目录名里最小的那个 Day 号归周。**
 
@@ -90,7 +92,7 @@ archive\
 |---|---|---|---|
 | `1001_Day1` | 10-01 | Day1 | 3 |
 | `1002_Day2-3` | 10-02 | Day2、Day3 | 7 |
-| `1003_Day4` | 10-03 | Day4 | 9 |
+| `1003_Day4` | 10-03 | Day4 | 10 |
 | `1004_Day5` | 10-04 | Day5 | 8 |
 | `1005_Day6` | 10-05 | Day6 | 2 |
 | `1006_Day6A` | 10-06 | Day6A | 2 |
@@ -109,7 +111,7 @@ archive\
 | `1012_Day10-11` | 10-12 | Day10、Day11 | 6 |
 | `1013_Day10-11` | 10-13 | Day10、Day11 | 3 |
 | `1014_Day11-12` | 10-14 | Day11、Day12（含 Fix1/Fix2） | 9 |
-| `1015_Day12-13` | 10-15 | Day12、Day13 | 9 |
+| `1015_Day12-13` | 10-15 | Day12、Day13 | 12 |
 | `1016_Day14` | 10-16 | Day14（含 Main1/Main2/MathDemo/PrimeDemo/ForWhileDemo） | 6 |
 | `1017_Day14-15` | 10-17 | Day14、Day15 | 3 |
 
@@ -120,13 +122,13 @@ archive\
 | 目录 | 日期 | 对应 Day | 文件数 |
 |---|---|---|---|
 | `1018_Day15` | 10-18 | Day15（含 Book、Person） | 3 |
-| `1019_Day15-16` | 10-19 | Day16（对象、构造方法、Book1、Student） | 7 |
-| `1020_Day17` | 10-20 | Day17（方法传参、Scanner） | 3 |
-| `1021_Day17-18` | 10-21 | Day18（foreach、split、Dogsort、ticketBought） | 14 |
-| `1022_Day19` | 10-22 | Day19（HashMap 词频） | 5 |
-| `1023_Day20` | 10-23 | Day20（HashSet 去重） | 1 |
+| `1019_Day15-16` | 10-19 | Day16（对象、构造方法、Book1、Student） | 11 |
+| `1020_Day17` | 10-20 | Day17（方法传参、Scanner） | 5 |
+| `1021_Day17-18` | 10-21 | Day18（foreach、split、Dogsort、ticketBought） | 15 |
+| `1022_Day19` | 10-22 | Day19（HashMap 词频） | 6 |
+| `1023_Day20` | 10-23 | Day20（HashSet 去重） | 2 |
 | `1024_Day20A` | 10-24 | Day20A（首次登场） | 1 |
-| `1025_Day21-22` | 10-25 | Day21（词频统计器）、Day22（继承：Animal/Dog/Cat/Bird） | 11 |
+| `1025_Day21-22` | 10-25 | Day21（词频统计器）、Day22（继承：Animal/Dog/Cat/Bird） | 14 |
 
 ---
 
@@ -134,10 +136,10 @@ archive\
 
 | 目录 | 日期 | 内容 | 文件数 |
 |---|---|---|---|
-| `Day24` | 10-25 | 多态、抽象类、Money/Cash/Coin、Animal 系 | 18 |
-| `Day25-发工资` | 10-27 | 接口 + 抽象类（Employee / Bonus / Clerk / Worker / Manager / Director / Day25B；2026-11-11 补课 9 个 check 文件） | 16 |
+| `Day24` | 10-25 | 多态、抽象类、Money/Cash/Coin、Animal 系 | 24 |
+| `Day25-发工资` | 10-27 | 接口 + 抽象类（Employee / Bonus / Clerk / Worker / Manager / Director / Day25B；2026-11-11 补课 9 个 check 文件 + 复习卷 `checkR5`） | 17 |
 | `Day26总` | 10-28 | 下面五个子目录，见下 | 16 |
-| `Day27总` | 10-29 | 递归（拆数字、汉诺塔、回文）；`check` 下 6 个查漏第 22 题文件 | 9 |
+| `Day27总` | 10-29 | 递归（拆数字、汉诺塔、回文）；`check` 下 14 个文件（查漏第 22 题 6 个 + 复习卷 #7/#9 共 8 个） | 17 |
 | `Day28总` | 10-31 | 旧书摊结算（Book / Day28 / Day28A / Student1 / README） | 5 |
 | `day25` | — | **空目录**，可删 | 0 |
 | `杂项` | 10-27 | `test.java`（二维数组验证） | 1 |
@@ -167,11 +169,11 @@ archive\
 
 | 目录 | 日期 | 内容 | 文件数 |
 |---|---|---|---|
-| `Day29总` | 10-31 | 泛型 + 可变参数，下面分子目录，见下 | 4 |
-| `Day30总` | 11-01 | 集合体系 + 迭代器，下面分子目录，见下 | 9 |
-| `Day31总` | 11-02 | File 文件操作（元信息），下面分子目录，见下 | 8 |
-| `Day32总` | 11-03 | 字节流 FileInputStream / FileOutputStream，下面分子目录，见下 | 6 |
-| `Day33总` | 11-04 | 字符流 InputStreamReader / OutputStreamWriter / BufferedReader，下面分子目录，见下 | 2 |
+| `Day29总` | 10-31 | 泛型 + 可变参数，下面分子目录，见下 | 5 |
+| `Day30总` | 11-01 | 集合体系 + 迭代器，下面分子目录，见下 | 13 |
+| `Day31总` | 11-02 | File 文件操作（元信息），下面分子目录，见下 | 10 |
+| `Day32总` | 11-03 | 字节流 FileInputStream / FileOutputStream，下面分子目录，见下 | 8 |
+| `Day33总` | 11-04 | 字符流 InputStreamReader / OutputStreamWriter / BufferedReader，下面分子目录，见下 | 7 |
 | `Day34总` | 11-05 | 综合：词频统计器 v3（HashMap 计数 + 比较器排序 + 写回文件），下面分子目录，见下 | 1 |
 | `订正` | 11-07 | 第五周补漏练习 A 组（集合排序）+ 11-12 三道加练，不分子目录，见下 | 5 |
 
@@ -241,10 +243,15 @@ archive\
 | 目录 | 日期 | 内容 | 文件数 |
 |---|---|---|---|
 | `杂项-0` | 11-07 | 第六周开课前的一次性收纳：必补八条第 1~4 条的练习 + 打包用的 Day34 副本 + 清单，下面见下 | 5 |
-| `Day36总` | 11-07 | equals / hashCode / toString 三件套实战：判等 + 哈希 + 集合去重 + 打印，下面分子目录，见下 | 2 |
-| `Day37总` | 11-08 | 第一个碰真实文件系统的程序：`File` + `FilenameFilter` 匿名内部类筛 `.java`，判空守卫顺序 + `File` 双参构造取真实字节数，下面分子目录，见下 | 2 |
-| `Day38总` | 11-09 | Lambda 与函数式接口入门：Runnable / Comparator / Consumer / 方法引用 / `forEach` / 自写 `map`+`filter`，下面分子目录，见下 | 4 |
-| `Day39总` | 11-10 | Stream 入门第一课：`filter` / `map` / `sorted` / `collect` / `groupingBy`，把前一天的 Lambda 换成流水线写法，下面分子目录，见下 | 1 |
+| `复习-2026-11-18_19` | 11-18 ~ 11-19 | 复习卷**第一轮** #1~#8（`checkR1`~`checkR8`、`checkR4B`、`checkR5B/C`、`checkR7A`~`E`）+ 封装 / static 首次学（`checkE1`、`checkE2`、`checkS1`）+ 自带 README | 20 |
+| `复习-2026-11-20_22` | 11-20 ~ 11-22 | 复习卷**第一轮** #9~#14、#23（`checkR9`、`checkR9B`、`checkR10`、`checkR11A`~`D`、`checkR12`、`checkR12B`、`checkR13`、`checkR13B`、`checkR13C`、`checkR14`、`checkR14B`、`checkR14C`、`checkR23A`）+ `DemoBuf` + 自带 README | 18 |
+| `方法课-2026-11-23_27` | 11-23 ~ 11-27 | 数据结构前的方法课 1.1~1.9、2.1~2.3（`learn1_*` 17 个 + `learn2_*` 8 个），见下面「复习卷 · 方法课 · 盲区诊断」 | 25 |
+| `盲区诊断-X_Y` | 11-22 前后 | 进场前的结构盲区四题 + 范围题：`checkX1`（引用改链）、`checkX2`（区间语义）、`checkX3`（泛型类 / Comparable 契约）、`checkX4`（带 bug 代码推演）、`checkY1`（范围先说清） | 5 |
+| `杂项-1` | 11-22 ~ 12-06 | 与课程无关的零散文件：`guessNum`、`no`、`checkZ1_作废_链表版超纲`、`demoRecur`、`test1`、`practice` | 6 |
+| `Day36总` | 11-07 | equals / hashCode / toString 三件套实战：判等 + 哈希 + 集合去重 + 打印，下面分子目录，见下 | 8 |
+| `Day37总` | 11-08 | 第一个碰真实文件系统的程序：`File` + `FilenameFilter` 匿名内部类筛 `.java`，判空守卫顺序 + `File` 双参构造取真实字节数，下面分子目录，见下 | 10 |
+| `Day38总` | 11-09 | Lambda 与函数式接口入门：Runnable / Comparator / Consumer / 方法引用 / `forEach` / 自写 `map`+`filter`，下面分子目录，见下 | 26 |
+| `Day39总` | 11-10 | Stream 入门第一课：`filter` / `map` / `sorted` / `collect` / `groupingBy`，把前一天的 Lambda 换成流水线写法，下面分子目录，见下 | 12 |
 
 ### `week_6\杂项-0\` 内部
 
@@ -286,23 +293,44 @@ archive\
 
 ---
 
-## pre_ds_2026-11：数据结构前的方法课（2026-11-23 ~ 11-27）
+## 复习卷 · 方法课 · 盲区诊断（2026-11-23 ~ 12-06，已并入 week_1 ~ week_6）
 
-进数据结构之前补的 1.1~1.9、2.1~2.3 方法课，加同期复习卷。**结课的全在这；2026-12-02 起 `src\` 只剩 `todo\`（第一个项目，写完另起仓库，不推这里）。**
+原来放在 `pre_ds_2026-11\`（方法课 1.1~1.9、2.1~2.3 + 同期复习卷 + 盲区诊断 + 零散）和 `pre_ds_2026-12-06\`（12-02 ~ 12-06 那一批）里的 **70 个文件，2026-12-06 全部按 week_1 ~ week_5 的「Day 目录 + `check\` 子目录」规律重新排布，两个 pre 文件夹已删除。** `src\` 现在只剩 `todo\`（第一个项目，写完另起仓库，不推这里）。
 
-| 目录 | 内容 | 文件 |
+### 排布规则
+
+| 文件类型 | 去处 | 依据 |
 |---|---|---|
-| `learn_1_x\` | 1.1 引用与门牌号 → 1.7 滑动窗口不变量、1.8 递归跨层状态、1.9 赋值链（17 个） | `learn1_1A`~`learn1_9A` |
-| `learn_2_x\` | 2.1 泛型类（`Box<E>` / `Pair<A,B>` / `Holder<E>` / `Slot<E>` 预测 / `Shelf<E>` 两套洞）、2.2 `Comparable` + 升降序、2.3 `Collections.sort` 两种写法（8 个） | `learn2_1A`~`learn2_1F`、`learn2_2A`、`learn2_3A` |
-| `check_R\` | 复习卷：#4/#5/#7 与 R7A/#15 字符流、#16 三件套、#17 匿名内部类、#18 Lambda、#19 方法引用、#20 Stream 全节五四卷、#21/#22、#7B 递归区间收缩、#9 `maxAndIndex`（含 9A/9B 两版）、#13、#23~#26（25 个） | `checkR4`、`checkR5`、`checkR7`、`checkR7A`、`checkR7B`、`checkR9`、`checkR9A`、`checkR9B`、`checkR13`、`checkR15`~`checkR20D`、`checkR21`~`checkR26` |
-| `check_X_Y\` | 进场前的结构盲区四题（引用改链、区间边界、泛型类、断点推演） | `checkX1/X2/X3/X4`、`checkY1` |
-| `misc\` | 与课程无关的零散文件（猜数字、临时草稿、作废的链表版超纲题、递归上下行演示、泛型擦除草稿） | `guessNum.java`、`no.java`、`checkZ1_作废_链表版超纲.java`、`demoRecur.java`、`test1.java` |
+| 复习卷（`checkR*` / `R7F` / `R9` / `R10` / `R12` / `R14` / `R15` / `R32F` / `R33` / `checkR27`，34 个） | 对应 Day 目录的 `check\` 子目录 | 跟查漏题 `checkD*` 同一套归档方式（见开头「check 归档」） |
+| 方法课 `learn1_*` / `learn2_*`（25 个） | `week_6\方法课-2026-11-23_27\` | 1.1~2.3 是一个连续课程序列，拆散会毁掉顺序；`week_5\订正`、`week_6\杂项-0` 就是「非 Day 材料单独成组」的先例 |
+| 盲区诊断 `checkX1`~`X4` / `checkY1`（5 个） | `week_6\盲区诊断-X_Y\` | 同上，进场前的一次性诊断 |
+| 零散 5 个 + `practice.java` | `week_6\杂项-1\` | 跟 `week_6\杂项-0` 同类 |
+
+### 复习卷落点（34 个）
+
+| 现在在哪 | 文件 | 台账知识点 |
+|---|---|---|
+| `week_1\1003_Day4\check\` | `checkR27` | #1 switch（主）+ #3 嵌套循环（次），按最小 Day 号归 week_1 |
+| `week_2\1015_Day12-13\check\` | `checkR4` / `checkR24` / `checkR26` | #4 冒泡排序 / #24 区间 [from, to) / #28 复杂度直觉（数内层跑几次） |
+| `week_3\1019_Day15-16\check\` | `checkR21` / `checkR22` | #21 封装 private / #22 static |
+| `week_3\1020_Day17\check\` | `checkR23` | #23 引用与门牌号 |
+| `week_4\Day25-发工资\check\` | `checkR5` | #5 接口方法的强转调用 |
+| `week_4\Day27总\check\` | `checkR7` / `checkR7A` / `checkR7B` / `checkR9` / `checkR9A` / `checkR9B` / `R7F` / `R9` | #7 递归出口 / #9 递归跨层状态 |
+| `week_5\Day29总\check\` | `R32F` | #32 泛型类 |
+| `week_5\Day30总\check\` | `R10` | #10 Iterator 边界 + 单行道 |
+| `week_5\Day32总\check\` | `checkR13` / `R12` / `R14` | #13 逐块比较两个文件 / #12 字节流 copy / #14 多流 `try(...)` 套哪层 |
+| `week_5\Day33总\check\`（**新建**） | `checkR15` / `checkR15B` / `R15` | #15 字符流语义 |
+| `week_6\Day36总\check\` | `checkR16` / `checkR25` | #16 equals / hashCode / toString 三件套 / #27 equals 与「谁在调 equals」 |
+| `week_6\Day37总\check\` | `checkR17` | #17 匿名内部类 |
+| `week_6\Day38总\check\` | `checkR18` / `checkR19` / `R33` | #18 Lambda / #19 方法引用三形态 / #33 `Collections.sort` 两种写法 |
+| `week_6\Day39总\check\` | `checkR20` / `checkR20B` / `checkR20C` / `checkR20D` | #20 Stream 四样 |
+
+### 两个要注意的地方
+
+1. **`checkR*` 的文件号不等于台账 #**：`checkR25` 考的是 #27、`checkR26` 考的是 #28（文件号是当时的出题序号，台账 # 是知识点编号）。归档按题头写的知识点走。
+2. **同一知识点的第一轮卷在 `week_6\复习-2026-11-18_19\` 和 `week_6\复习-2026-11-20_22\`**（11-18 ~ 11-22 那一批，共 38 个）。第二轮起的卷现在按 Day 归进了各周 `check\`，所以同一个知识点会出现在两处 —— 例如 #4 冒泡：第一轮 `week_6\复习-2026-11-18_19\checkR4.java`，第二轮 `week_2\1015_Day12-13\check\checkR4.java`。
 
 **判档关键词**：1.1 过（A/B 参半）、1.2 判 B（四版才对）、1.3~1.4 判 A、1.5 判 B、1.6 判 B、1.7 判 B；`#19` 判 B（退步于首次一次过）、`#20` 判 B（12-02 再查）；2.1 判 **B+**（`learn2_1D` 预测三格错一格）、2.2 判 **B+**（主线 A，稳定排序靠对照实验才答出）。
-
-**还留在 `src\` 的两卷（2026-11-27 归档时的状态）**：`checkR7B.java`（#7 递归跨层状态第二次，空模板没动）、`checkR9.java`（#9 `maxAndIndex`，六判据，空模板没动）。
-
-> 上面这两卷后来都写了，连同 #13、#23~#26、`learn2_3A`、`demoRecur`、`test1` 于 **2026-12-02** 一起归档，`src\` 顶层已清空。
 
 **对应的题号、日期、复查日全在 `E:\dsh\java\规划\待复习清单.md`**，这里只存代码。
 
