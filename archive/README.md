@@ -28,10 +28,13 @@ archive\
 ├── week_3\   第三周  Day15 ~ Day21     8 个目录   57 个文件
 ├── week_4\   第四周  Day22 ~ Day28     7 个目录   80 个文件
 ├── week_5\   第五周  Day29 ~ Day34    7 个目录   49 个文件
-└── week_6\   第六周  Day36 ~ Day39   10 个目录  135 个文件
+├── week_6\   第六周  Day36 ~ Day39   10 个目录  135 个文件
+└── 数据结构\  数据结构阶段 learnN\    1 个目录    3 个文件
 ```
 
 **计数口径（2026-12-06 重算）：**「目录数」= `week_N` 下的顶层目录个数；「文件数」= 该目录**含 `check\` 子目录在内**的全部文件。
+
+**数据结构阶段不按周分，按块号 `learnN\` 分**（2026-12-11 起，规则见 [`归档规矩.md`](归档规矩.md) 第 2 节）；计数口径同上。
 
 **分周规则：按目录名里最小的那个 Day 号归周。**
 
@@ -292,6 +295,18 @@ archive\
 | 子目录 | 文件 | 内容 |
 |---|---|---|
 | `Day39-0` | `Day39.java` | Stream 入门，五个方法把同一份数据 `java/io/stream/file/buffered/a/reader/go/code`（长度 4/2/6/4/8/1/6/2/4）走五遍。`a0` 返回 `List<Integer>`：`filter(s -> s.length() >= 3).map(String::length).collect(Collectors.toList())` → `[4, 6, 4, 8, 6, 4]`；`a1` 长度≥4 且按长度**降序**：`filter(...).sorted(Comparator.comparingInt(String::length).reversed())` → `[buffered, stream, reader, java, file, code]`（同长度的保持原始顺序，因为 `sorted` 是稳定排序，没加 `thenComparing`）；`a2` 全大写 `map(String::toUpperCase)`；`a3` `filter(s -> s.startsWith("r")).size()` → `1`（只有 reader）；`a4` `groupingBy(String::length, Collectors.counting())` → `{1=1, 2=2, 4=3, 6=2, 8=1}`（**值类型是 Long 不是 Integer**，写成 `Map<Integer,Integer>` 编译不过）。五段实跑全对，编译零警告。L41-51 是他自己注释掉的一段练习残留，原话「这些全部是用来练习的 作废但是我不想删除」——里面的六行（`sorted()` / `sorted(reversed)` / `count()` / `anyMatch` / `limit(3)+joining` / `groupingBy`）都已单独跑通，只是没留输出 |
+
+---
+
+## 数据结构\：块 0（前置 Node 与大 O）
+
+2026-12-09 起新增的阶段，2026-12-11 首次归档。不按 Day 分，按块号 `learnN\` 分（规则见 [`归档规矩.md`](归档规矩.md) 第 2 节）。
+
+| 目录 | 日期 | 内容 | 文件数 |
+|---|---|---|---|
+| `learn0` | 12-11 | 单链表 `NodeChain`：`learn0_A.java`（尾插 `addLast` + 查找 `find` + 打擂台 `max`）、`learn0_B.java`（按值全量删 `removeAll` + 按序号删 `deleteAt`）、`learn0_B_1.java`（条件全量删 `removeLessThan` + 删尾 `removeLast`） | 3 |
+
+**注意**：这三份是用 `git mv` 从 `src\` 搬进来的，但它们在 `src\` 时从未提交过，所以 `git log --follow` 追不到 `src\` 阶段的历史。块 0 的判据进度与必答问状态见 `E:\dsh\java\Gemini\数据结构进度.md`。
 
 ---
 
