@@ -29,7 +29,7 @@ archive\
 ├── week_4\   第四周  Day22 ~ Day28     7 个目录   80 个文件
 ├── week_5\   第五周  Day29 ~ Day34    7 个目录   49 个文件
 ├── week_6\   第六周  Day36 ~ Day39   10 个目录  135 个文件
-└── 数据结构\  数据结构阶段 learnN\    1 个目录    3 个文件
+└── 数据结构\  数据结构阶段 learnN\    2 个目录    7 个文件
 ```
 
 **计数口径（2026-12-06 重算）：**「目录数」= `week_N` 下的顶层目录个数；「文件数」= 该目录**含 `check\` 子目录在内**的全部文件。
@@ -298,15 +298,16 @@ archive\
 
 ---
 
-## 数据结构\：块 0（前置 Node 与大 O）
+## 数据结构\：按块归档（learnN\）
 
 2026-12-09 起新增的阶段，2026-12-11 首次归档。不按 Day 分，按块号 `learnN\` 分（规则见 [`归档规矩.md`](归档规矩.md) 第 2 节）。
 
 | 目录 | 日期 | 内容 | 文件数 |
 |---|---|---|---|
 | `learn0` | 12-11 | 单链表 `NodeChain`：`learn0_A.java`（尾插 `addLast` + 查找 `find` + 打擂台 `max`）、`learn0_B.java`（按值全量删 `removeAll` + 按序号删 `deleteAt`）、`learn0_B_1.java`（条件全量删 `removeLessThan` + 删尾 `removeLast`） | 3 |
+| `learn1` | 12-15 | 复杂度与动态数组栈：`ResizingArrayStack.java`（泛型动态数组栈 + 3 道短答）、`ResizingArrayStackBlind.java`（盲写复核）、`Parentheses.java`（algs4 1.3.4 括号匹配）、`BracketChecker.java`（双成员栈定位器变式，零 `java.util` 容器） | 4 |
 
-**注意**：这三份是用 `git mv` 从 `src\` 搬进来的，但它们在 `src\` 时从未提交过，所以 `git log --follow` 追不到 `src\` 阶段的历史。块 0 的判据进度与必答问状态见 `E:\dsh\java\Gemini\数据结构进度.md`。
+**注意**：上述文件均用 `git mv` 从 `src\` 搬入（搬入前在 `src\` 未单独提交，故 `git log --follow` 起点在 `archive\数据结构\learnN\`）。各块判据进度见 `E:\dsh\java\Gemini\数据结构进度.md`。
 
 ---
 
